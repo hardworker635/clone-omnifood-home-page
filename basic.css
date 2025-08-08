@@ -1,0 +1,171 @@
+/* begininning*/
+
+body{
+    margin:0px;
+    font-family: "Rubik", sans-serif; /*given by the designer*/
+}
+
+.nav-bar > li{ /*this should be applied to the list items*/ 
+    
+    display:inline; /*list elements are block elements are by default - we are making them into inline elements*/
+}
+
+ul{
+    list-style-type: none;
+    margin: 0px;
+    padding: 0px;
+}
+.nav-bar > li > img{
+    height: 22px;
+}
+.nav-bar{
+    padding: 30px;
+}
+.float-right{
+    float:right;
+    padding-right: 70px;
+}
+.float-right > a{
+    text-decoration: none;
+     color: #333; /*given by designer* */
+     font-weight: 600;
+     font-size: 17px;
+    
+}
+
+/*section 1 */
+
+.parent-container{
+    padding-top: 2%;
+    padding-left: 5%;
+    padding-right:5%;
+    display:flex;
+}
+.child-container{
+
+    flex:1;
+}
+.heading{
+    font-size: 40px;
+    font-weight:800;
+
+    line-height: 50px;
+}
+.sub-heading{
+    font-size: 20px;
+    line-height: 34px;
+    color: #555;
+    font: weight 500px;;
+
+}
+.people{
+    width: 220px;
+}
+
+/*sub-article*/
+.sub-article-head{
+    color:#555;
+    text-align: center;
+}
+.logo_images{
+    filter:grayscale(100%);
+    width: 170px;
+    
+}
+.container{
+    margin-top: 2%;
+    padding-left: 5%;
+    padding-right: 4%;
+    display: flex;
+    margin-bottom: 8%;
+    
+    justify-content: space-between;
+    
+    flex-direction: row;
+}
+.item{
+    flex-basis: 20%;
+
+}
+
+/*phone interface*/
+
+.parent-sc{
+    padding: 5%;
+    display: flex;
+   
+    
+}
+.head-mobile-prototype > h4, .head-mobile-prototype > h1{
+
+    margin-left: 5%;
+}
+.sub-head{
+    letter-spacing: -0.5px;
+    margin-bottom: 10px;
+}
+.head-mobile-prototype > h1{
+    letter-spacing: -0.5px;
+    margin-top: 0px;
+}
+.child-sc{
+    flex-basis: 50%;
+    
+}
+.child-sc > img{
+
+    width: 34%;
+    
+    float: right;
+    padding-right: 27%;
+
+}
+.num{
+
+    font-size: 85px;
+    margin: 0px;
+    margin-top: 30px;
+    font-weight: 900;
+    color: lightgray;
+    
+
+}
+.another-heading{
+
+    margin-top: 0px;
+    font-size: 30px;
+    font-weight: 800;
+    font-family:Arial, Helvetica, sans-serif;
+    letter-spacing: -0.5px;
+   
+}
+.plus{
+    font-size: 18px;
+}
+.own-prop > img{
+    float: left;
+    padding-left: 27% ;
+}
+.other{
+    text-align: center;
+    letter-spacing: -0.5px;
+}
+/* three divisions */
+
+.component{
+    display: flex;
+    flex-direction: column;
+
+}
+.super{
+    display: flex;
+    flex-direction: row;
+
+}
+.sub{
+    width: 33%;
+}
+.picture > img{
+    width:100px;
+}
+

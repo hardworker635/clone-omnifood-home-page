@@ -1,0 +1,5 @@
+--> to equally divide two flexboxes in a page, use the flex: 1 property 
+ --> to distribute the available space evenly between the two containers.
+
+ Everything that can be clicked on should go in the a tag
+ 
